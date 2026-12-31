@@ -6,8 +6,8 @@ description: |
   the replacement from their real sentences. Use for "학술 문체로 바꿔줘", "보고서 문체로 고쳐줘", "국문 문체
   교정", "한국어 스타일 맞춰줘", "이 표현 학술적이지 않아", "본보기 글처럼 고쳐줘". For Korean drafts prefer
   this over meta-styling and meta-styling-v2. Not for building the corpus (extraction-style-korean), for
-  sentences that are unclear (meta-clarity-korean), for writing or developing policy text
-  (meta-policy-korean), or for English drafts (meta-styling-v2).
+  sentences that are unclear (meta-clarity-korean), for writing text that does not exist yet
+  (meta-writing-korean), or for English drafts (meta-styling-v2).
 allowed-tools:
   - Read
   - Write
