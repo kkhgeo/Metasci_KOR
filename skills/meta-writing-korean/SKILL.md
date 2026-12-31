@@ -39,8 +39,21 @@ Talk to the author in Korean.
 ## 1. Settle what is being written
 
 From the request, the working folder, and `outline.md` if there is one, establish what kind of text this is,
-which part of it, who reads it, and the one sentence it has to get across. Read the part of
-`references/sections.md` for this section or kind of text.
+which part of it, who reads it, and the one sentence it has to get across. Read the one file
+in `references/manual/` for what is being written, before the sources, because it says what to look for:
+
+| Being written | File |
+|---|---|
+| 제목, 초록, 요약, 키워드 | `01_title_abstract.md` |
+| 서론 | `02_introduction.md` |
+| 연구 방법 | `03_methods.md` |
+| 결과 | `04_results.md` |
+| 고찰, 논의 | `05_discussion.md` |
+| 결과 및 고찰 | `04_results.md` and `05_discussion.md` |
+| 결론 | `06_conclusion.md` |
+| 보고서, 정책 글, 제안서 | `07_reports_proposals.md` |
+
+Open only that file, not the folder. A journal's or an institution's rules come before it.
 
 - **With an `outline.md`**, it is the plan. The latest decision in it wins. Write one paragraph at a time and
   wait for the author after each, unless they ask for the whole. What follows `집필 메모:` is a note, and what
@@ -60,6 +73,9 @@ Then plan: for each paragraph, one line of claim and what supports it, in the or
 one before. If the evidence contradicts a claim the author gave, show them before writing it.
 
 ## 3. Draft
+
+Read `references/manual/00_universal.md`, the principles that hold everywhere. They are for judging a sentence that
+does not work, not a list to satisfy one by one.
 
 Write in Korean from the start, not in translated English. Carry one line of argument through the paragraph,
 so that each sentence answers the question the last one raised. Use the words the field uses in print. A
@@ -104,6 +120,7 @@ Go back to the sources with the finished text:
 - Every cited work says what it is cited for, as strongly and as widely. If you could not open the original,
   write `[원문 미확인]`. Never fill in a missing year, page, or DOI.
 - Each statement of cause names what supports it.
+- The text does what the section file asks, and nothing in it goes against the universal principles.
 - The adjustment changed how the claim is put, not what is claimed.
 
 ## Hand over
@@ -119,4 +136,4 @@ Save to the author's file when they accept the text.
 
 ---
 
-**Version**: 1.0.0 (2026-12-31). See `CHANGELOG.md`.
+**Version**: 1.1.0 (2026-12-31). See `CHANGELOG.md`.
