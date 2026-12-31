@@ -5,7 +5,7 @@
 
 | 스킬 | 하는 일 | 버전 |
 |---|---|---|
-| [`meta-policy-korean`](skills/meta-policy-korean/SKILL.md) | 정책 보고서, 정책 브리프, 정책 논문을 쓴다. `outline.md`, 주제, 초고 가운데 하나를 받아 논증, 근거, 읽기 순으로 세 차례 고친다. | 2.0.0 |
+| [`meta-policy-korean`](skills/meta-policy-korean/SKILL.md) | 정책 보고서, 정책 브리프, 정책 논문을 쓴다. `outline.md`, 주제, 초고 가운데 하나를 받아 회차마다 새 검토자가 결점을 찾고 스크립트가 판을 기록하며, 최대 네 차례 고친다. Python 3.8 이상이 필요하다. | 2.1.0 |
 
 ## 설치
 
