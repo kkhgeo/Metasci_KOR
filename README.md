@@ -5,6 +5,7 @@
 
 | 스킬 | 하는 일 | 버전 |
 |---|---|---|
+| [`meta-writing-korean`](skills/meta-writing-korean/SKILL.md) | 논문, 보고서, 정책 글, 제안서처럼 전문적인 글을 새로 쓴다. 저자의 자료와 선행 지식으로 초안을 쓴 뒤, 관련된 실제 글에서 예시를 찾아 비교하고 조정한다. 계산이 필요할 때만 Python 3.8 이상을 쓴다. | 1.0.0 |
 | [`meta-policy-korean`](skills/meta-policy-korean/SKILL.md) | 정책 보고서, 정책 브리프, 정책 논문을 쓴다. `outline.md`, 주제, 초고 가운데 하나를 받아 회차마다 새 검토자가 결점을 찾고 스크립트가 판을 기록하며, 최대 네 차례 고친다. Python 3.8 이상이 필요하다. | 2.1.0 |
 | [`meta-clarity-korean`](skills/meta-clarity-korean/SKILL.md) | 이미 쓴 국문 원고를 교정한다. 독자가 멈추거나 잘못 읽을 곳만 고치고, 저자만 아는 내용은 묻는다. Python 3.8 이상이 필요하다. | 1.0.1 |
 | [`extraction-style-korean`](skills/extraction-style-korean/SKILL.md) | 본보기로 삼을 한국어 보고서나 논문(PDF)에서 쓰는 말, 문장 끝, 연결 방식, 인용 방식을 세고 실제 문장과 함께 모은다. Python 3.9 이상, `kiwipiepy`, `pypdfium2`가 필요하다. | 1.0.0 |
@@ -30,7 +31,9 @@ claude plugin marketplace add kkhgeo/Metasci_KOR
 claude plugin install metasci-kor@metasci-kor
 ```
 
-Claude Code를 새로 열고 "이 주제로 정책 보고서 써줘"처럼 말하거나, `/metasci-kor:meta-policy-korean`, `/metasci-kor:meta-clarity-korean`으로 직접 부른다.
+Claude Code를 새로 열고 "이 주제로 정책 보고서 써줘"처럼 말하거나, `/metasci-kor:meta-writing-korean`, `/metasci-kor:meta-policy-korean`, `/metasci-kor:meta-clarity-korean`으로 직접 부른다.
+
+METASCI 저장소에도 `meta-writing-korean`이라는 옛 스킬이 있다. 둘 다 설치했으면 `/metasci-kor:meta-writing-korean`으로 불러야 이 저장소의 것이 실행된다.
 
 ## 업데이트
 
