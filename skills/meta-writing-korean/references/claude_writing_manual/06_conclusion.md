@@ -9,8 +9,8 @@ One to three short paragraphs. If the journal has no separate Conclusion, end th
 
 - **Synthesise. Do not list the results again.** Join the main findings into one statement. Keep a
   number only if the answer depends on it.
-  - Weak: `질산염은 감소하였고, 동위원소비는 증가하였으며, 용존산소는 낮았다.`
-  - Better: `질산염은 [깊이] 아래에서 주로 [과정]에 의해 제거되었으며, 따라서 [결과]이다.`
+  - Weak: "Nitrate decreased, isotope ratios increased, and oxygen was low."
+  - Better: "Nitrate was removed mainly by [process] below [depth], so [consequence]."
 - **Add nothing new:** no new data, results, or arguments.
 - **Answer the gap named in the Introduction**, in the same terms.
 - **Keep the strength the claims had in the Discussion.** A conclusion often loses its conditions

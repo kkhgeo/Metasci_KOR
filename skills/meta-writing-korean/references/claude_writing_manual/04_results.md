@@ -5,9 +5,9 @@ understand and evaluate them.
 
 ## 1. Organise the section
 
-- If the author wants data only, or comparison without explanation, keep to that. Either way, keep the
-  basis of comparison, the meaning of each measure, and any condition the finding depends on.
-- Follow the paragraph roles in the `outline.md`. Without one, group findings by research
+- Keep to the `results_style` already chosen. Every style keeps the basis of comparison, the meaning
+  of each measure, and any condition the finding depends on.
+- Follow the paragraph roles in the manuscript map. Without a map, group findings by research
   question, in the order Methods introduced them. In each group, give the main finding, then the
   pattern and the derived quantity that separates competing explanations, then any comparison or
   explanation attached to that finding.
@@ -18,24 +18,24 @@ understand and evaluate them.
 
 - **Introduce each group of figures or tables with its overall trend**, then point to the values
   that deserve attention.
-- **Say what the pattern is, not only that it exists.** `X가 증가할수록 Y가 증가한다` repeats the graph. State
+- **Say what the pattern is, not only that it exists.** "Y rises with X" repeats the graph. State
   whether the rise is linear, starts at a threshold, or levels off, if the data can show it.
 - **Do not repeat a table in prose.** Quote a value only if the sentence fails without it, usually
   one or two per point.
-  - Weak: `A 지점은 12.3, B 지점은 14.1, C 지점은 11.8, D 지점은 15.2였다(표 1).`
-  - Better: `값은 D 지점에서 가장 높고 C 지점에서 가장 낮았으며, 그 차이는 1.3배였다(표 1).`
+  - Weak: "Site A was 12.3, Site B was 14.1, Site C was 11.8, and Site D was 15.2 (Table 1)."
+  - Better: "Values were highest at Site D and lowest at Site C (Table 1), a 1.3-fold spread."
 - **Account for anomalies.** Explain a dip, a peak, or a change in slope, or say that the data
   cannot explain it. Do not pass over it.
 - **Report statistics in full.** Give n and spread with each central value, and an effect size or
-  confidence interval with each p value. Mark what is absent, for example `[확인: n]`.
+  confidence interval with each p value. Mark what is absent, for example `[missing: n]`.
 - **For models and simulations**, give the parameters, sample numbers, and initial conditions a
   reader needs to repeat the result, or point to where they are listed.
 
 ## 3. Place interpretation
 
 Interpretation is not excluded from Results. Decide by the role it plays, not by its length or by
-how many sources it cites. Each causal statement names what
-supports it.
+how many sources it cites. The support each statement needs is set in `SKILL.md`, Interpretation
+Boundary.
 
 | Keep in Results | Leave to a separate Discussion |
 |---|---|
@@ -47,9 +47,9 @@ supports it.
 - **Test:** if the explanation were removed, what would the reader have to guess? If the answer
   matters for judging the finding, keep it.
 - **Do not add an interpretive sentence to every paragraph.** Many findings need none.
-- **Do not grade a result with `놀랍게도` or `흥미롭게도`.** Say what was expected and how
+- **Do not grade a result with "surprisingly" or "interestingly".** Say what was expected and how
   the finding differs.
-- **An outline assigns a place, not proof.** If the source check fails, narrow or hold the explanation and
+- **A map assigns a place, not proof.** If the source check fails, narrow or hold the explanation and
   tell the author.
 
 ## 4. Compare with prior work

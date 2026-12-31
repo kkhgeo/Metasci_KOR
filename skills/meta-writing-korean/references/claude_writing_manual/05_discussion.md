@@ -5,7 +5,7 @@ they reach, and what they leave open.
 
 ## 1. Organise the section
 
-Follow `outline.md`, including what it reserves for Discussion. Without one, use these
+Follow the manuscript map, including what it reserves for Discussion. Without a map, use these
 roles in this order. They are not a fixed number of paragraphs.
 
 1. **Answer:** what the study found, as an answer to the question.
@@ -26,9 +26,9 @@ posed a hypothesis, say whether the results support it.
 ## 3. Interpret, do not repeat
 
 - **Make statements about the results.** Quote a value only when the argument turns on it.
-  - Weak: `질산염 농도는 깊이에 따라 감소하였다(표 2).`
-  - Better: `질산염 농도가 깊이에 따라 감소하는 동안 동위원소비는 증가하였다. 이는 혼합만이 아니라 탈질에 의해 질산염이
-    제거되었을 때 예상되는 변화이다(저자, 연도).`
+  - Weak: "Nitrate decreased with depth (Table 2)."
+  - Better: "Nitrate decreased with depth while its isotope ratios rose, as expected if
+    denitrification, not mixing alone, removed it (Author, Year)."
 - **Combine findings.** Say what appears when the analyses are read together that none of them shows
   alone. If Results already explained a finding, repeat only enough to start the new point.
 - **Read the findings against the theory or model the Introduction set up.** New literature may enter
@@ -36,8 +36,7 @@ posed a hypothesis, say whether the results support it.
 
 ## 4. Establish the explanation
 
-Each causal statement names what supports it: this study's analysis, a source you read, or a stated
-assumption. A citation alone does not show that the mechanism acted here.
+The support each causal statement needs is set in `SKILL.md`, Interpretation Boundary.
 
 - **Do not turn association into cause.** For correlational or cross-sectional data, consider reverse
   direction and a shared cause.
@@ -49,8 +48,8 @@ assumption. A citation alone does not show that the mechanism acted here.
 
 ## 5. Keep the reach of the claims honest
 
-- **Do not move from sample to population unnoticed.** `시료 25개 중 20개에서 관찰되었다` is not
-  `이러한 지역의 80%`.
+- **Do not move from sample to population unnoticed.** "Observed in 20 of 25 samples" is not "80% of
+  such sites".
 - **Argue for wider relevance.** Say why a result from one place should hold in another, and under
   what conditions.
 - **Give implications their basis.** Say who could use the finding, for what, and what would have to
@@ -59,11 +58,11 @@ assumption. A citation alone does not show that the mechanism acted here.
 ## 6. State limitations and open questions
 
 - **Be specific.** Name the limitation, the claim it affects, and in which direction if known.
-  - Weak: `이 연구는 시료 수가 적다는 한계가 있다.`
-  - Better: `시료를 한 계절에만 채취하였으므로, 이 추정값은 고유량기에는 적용되지 않을 수 있다.`
+  - Weak: "This study has some limitations, such as the sample size."
+  - Better: "Samples were taken in one season, so the estimate may not hold during high flow."
 - **Then say what still stands, and why.** If a limitation does undermine a claim, narrow the claim.
-- **Close with questions that follow from the findings**, and what would answer them. `추가
-  연구가 필요하다` says nothing. If a separate Conclusion covers future work, do not say it twice.
+- **Close with questions that follow from the findings**, and what would answer them. "Further
+  research is needed" says nothing. If a separate Conclusion covers future work, do not say it twice.
 
 ## 7. Combined Results and Discussion
 

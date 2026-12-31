@@ -3,12 +3,12 @@
 Let a competent reader with the same resources repeat the study and judge whether its results can
 be trusted.
 
-**Never supply a fact that the author has not given.** Mark it and ask: `[확인: 기기 모델]`,
-`[확인: 윤리 승인]`. Most of this section is fact, so gaps here are common.
+**Never supply a fact that the author has not given.** Mark it and ask: `[missing: instrument
+model]`, `[missing: ethics approval]`. Most of this section is fact, so gaps here are common.
 
 ## 1. Organise the section
 
-Follow the `outline.md`. Without one, use the blocks below in this order. Give each method its
+Follow the manuscript map. Without a map, use the blocks below in this order. Give each method its
 own subsection when the journal allows headings. Within a block, follow the order of the objectives.
 
 1. **Study design:** observational or experimental, cross-sectional or repeated, controls, and any
@@ -25,7 +25,7 @@ own subsection when the journal allows headings. Within a block, follow the orde
 - **Say why** a measurement was made when the reason is not obvious, in one short sentence.
 - **Justify a choice that departs from common practice**, or a harder procedure used where a simpler
   one exists. Use a citation, a guideline, or the condition that required it. If the sources give no
-  reason, write `[확인: 선택한 이유]`.
+  reason, write `[justification needed]`.
 
 ## 3. Report samples and measurements
 

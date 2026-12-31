@@ -6,8 +6,8 @@ what it means. Read part 4 only when a title or keywords are requested.
 ## 1. Settle the form first
 
 The journal decides the word limit, the subheadings, and the usual voice. Ask for its rules and do
-not assume a word limit. If there is no target journal, say that published advice differs (by length,
-by whether it needs an English abstract, and by headings) and ask which to
+not assume a word limit. If there is no target journal, say that published advice differs (100–150
+words for some conferences, 200–300 for many journals; active or passive by field) and ask which to
 follow. If the study type has a reporting checklist, such as CONSORT for trials, include its items.
 
 ## 2. Assemble it from the finished paper
@@ -27,14 +27,14 @@ Take each part from the text and shorten it.
 - **Methods:** leave out parameters and settings. Mention a method only if its result is also given.
 - **Results:** give this part the most space. Give key values with their spread, or an effect size
   with its interval, as the paper reports them.
-  - Weak: `지점 간 농도 차이가 뚜렷하였다.`
-  - Better: `농도는 [지점]에서 [지점]까지 [X]에서 [Y]로 감소하였다(n = [N]).`
+  - Weak: "Concentrations differed markedly among sites."
+  - Better: "Concentrations fell from [X] to [Y] (n = [N]) between [site] and [site]."
 - **Conclusion:** answer the aim directly, and keep the conditions the paper attaches to the answer.
-  Do not end on `시사점을 논의하였다.`
+  Do not end on "The implications are discussed."
 
 ## 3. Make it stand alone
 
-- **Do not point to the paper:** no `그림 2에서 보듯이` or `아래에서 논의한다`.
+- **Do not point to the paper:** no "as shown in Figure 2", "in this paper", or "discussed below".
 - **Leave out** citations, figures, tables, and equations. Naming prior work without a citation is
   acceptable when the study builds directly on it.
 - **Include the terms a reader would search for.**
@@ -44,7 +44,7 @@ Take each part from the text and shorten it.
 
 - **Name what is specific to this study:** the main variable or process, the setting or material, and
   the approach if it matters. Put the most important term first.
-- **Cut empty openings:** `~에 관한 연구`, `~에 대한 고찰`, `~의 영향`, `새로운`. If there is an
+- **Cut empty openings:** "Study of", "An investigation of", "Effect of", "Novel". If there is an
   effect, name it.
 - **Prefer a title that describes the study.** Use one that states the finding only when the evidence
   is firm and the journal accepts it. Avoid questions and wordplay.
