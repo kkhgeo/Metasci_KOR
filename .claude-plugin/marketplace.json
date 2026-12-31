@@ -1,0 +1,14 @@
+{
+  "name": "metasci-kor",
+  "description": "한국어 학술·정책 글쓰기를 위한 Claude 스킬 모음",
+  "owner": {
+    "name": "KKH"
+  },
+  "plugins": [
+    {
+      "name": "metasci-kor",
+      "source": "./",
+      "description": "한국어 학술·정책 글쓰기를 위한 Claude 스킬 모음"
+    }
+  ]
+}
